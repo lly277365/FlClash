@@ -628,6 +628,12 @@ class SystemAction extends _$SystemAction {
         .update((state) => state.copyWith(systemProxy: !state.systemProxy));
   }
 
+  void updateKeepSystemProxy() {
+    ref.read(networkSettingProvider.notifier).update(
+          (state) => state.copyWith(keepSystemProxy: !state.keepSystemProxy),
+        );
+  }
+
   void updateAutoLaunch() {
     ref
         .read(appSettingProvider.notifier)

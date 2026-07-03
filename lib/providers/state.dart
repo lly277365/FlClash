@@ -124,8 +124,10 @@ ProxyState proxyState(Ref ref) {
 @riverpod
 TrayState trayState(Ref ref) {
   final isStart = ref.watch(runTimeProvider.select((state) => state != null));
-  final systemProxy = ref.watch(
-    networkSettingProvider.select((state) => state.systemProxy),
+  final networkVm2 = ref.watch(
+    networkSettingProvider.select(
+      (state) => VM2(state.systemProxy, state.keepSystemProxy),
+    ),
   );
   final clashConfigVm3 = ref.watch(
     patchClashConfigProvider.select(
@@ -145,7 +147,8 @@ TrayState trayState(Ref ref) {
     mode: clashConfigVm3.a,
     port: clashConfigVm3.b,
     autoLaunch: appSettingVm3.a,
-    systemProxy: systemProxy,
+    systemProxy: networkVm2.a,
+    keepSystemProxy: networkVm2.b,
     tunEnable: clashConfigVm3.c,
     isStart: isStart,
     locale: appSettingVm3.b,

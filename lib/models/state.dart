@@ -127,6 +127,7 @@ abstract class TrayState with _$TrayState {
     required int port,
     required bool autoLaunch,
     required bool systemProxy,
+    required bool keepSystemProxy,
     required bool tunEnable,
     required bool isStart,
     required String? locale,

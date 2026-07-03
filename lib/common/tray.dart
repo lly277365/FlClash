@@ -166,6 +166,16 @@ class Tray {
       );
       menuItems.add(MenuItem.separator());
     }
+    menuItems.add(
+      MenuItem.checkbox(
+        label: appLocalizations.keepSystemProxy,
+        onClick: (_) {
+          systemAction.updateKeepSystemProxy();
+        },
+        checked: trayState.keepSystemProxy,
+      ),
+    );
+    menuItems.add(MenuItem.separator());
     final autoStartMenuItem = MenuItem.checkbox(
       label: appLocalizations.autoLaunch,
       onClick: (_) async {
