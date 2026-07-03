@@ -97,6 +97,8 @@
   "show": "显示",
   "exit": "退出",
   "systemProxy": "系统代理",
+  "keepSystemProxy": "不改变系统代理",
+  "keepSystemProxyDesc": "进入和退出时都不修改系统代理设置",
   "project": "项目",
   "core": "内核",
   "tabAnimation": "选项卡动画",

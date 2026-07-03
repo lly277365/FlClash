@@ -372,6 +372,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "keepAliveIntervalDesc": MessageLookupByLibrary.simpleMessage(
       "TCPキープアライブ間隔",
     ),
+    "keepSystemProxy": MessageLookupByLibrary.simpleMessage("システムプロキシを変更しない"),
+    "keepSystemProxyDesc": MessageLookupByLibrary.simpleMessage(
+      "起動時と終了時にシステムプロキシを変更しません",
+    ),
     "key": MessageLookupByLibrary.simpleMessage("キー"),
     "language": MessageLookupByLibrary.simpleMessage("言語"),
     "layout": MessageLookupByLibrary.simpleMessage("レイアウト"),

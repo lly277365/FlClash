@@ -326,6 +326,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "ja": MessageLookupByLibrary.simpleMessage("日语"),
     "justNow": MessageLookupByLibrary.simpleMessage("刚刚"),
     "keepAliveIntervalDesc": MessageLookupByLibrary.simpleMessage("TCP保持活动间隔"),
+    "keepSystemProxy": MessageLookupByLibrary.simpleMessage("不改变系统代理"),
+    "keepSystemProxyDesc": MessageLookupByLibrary.simpleMessage(
+      "进入和退出时都不修改系统代理设置",
+    ),
     "key": MessageLookupByLibrary.simpleMessage("键"),
     "language": MessageLookupByLibrary.simpleMessage("语言"),
     "layout": MessageLookupByLibrary.simpleMessage("布局"),

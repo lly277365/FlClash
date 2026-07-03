@@ -270,6 +270,7 @@ abstract class ProxyState with _$ProxyState {
   const factory ProxyState({
     required bool isStart,
     required bool systemProxy,
+    required bool keepSystemProxy,
     required List<String> bassDomain,
     required int port,
   }) = _ProxyState;

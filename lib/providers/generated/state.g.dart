@@ -228,7 +228,7 @@ final class ProxyStateProvider
   }
 }
 
-String _$proxyStateHash() => r'3df11daa70bd06de32da43e9b3e09a74389264b2';
+String _$proxyStateHash() => r'cafe6657821c62f4c062efebefdbdeab077f037a';
 
 @ProviderFor(trayState)
 final trayStateProvider = TrayStateProvider._();

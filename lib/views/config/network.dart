@@ -128,6 +128,31 @@ class SystemProxyItem extends ConsumerWidget {
   }
 }
 
+class KeepSystemProxyItem extends ConsumerWidget {
+  const KeepSystemProxyItem({super.key});
+
+  @override
+  Widget build(BuildContext context, ref) {
+    final appLocalizations = context.appLocalizations;
+    final keepSystemProxy = ref.watch(
+      networkSettingProvider.select((state) => state.keepSystemProxy),
+    );
+
+    return ListItem.switchItem(
+      title: Text(appLocalizations.keepSystemProxy),
+      subtitle: Text(appLocalizations.keepSystemProxyDesc),
+      delegate: SwitchDelegate(
+        value: keepSystemProxy,
+        onChanged: (bool value) async {
+          ref
+              .read(networkSettingProvider.notifier)
+              .update((state) => state.copyWith(keepSystemProxy: value));
+        },
+      ),
+    );
+  }
+}
+
 class Ipv6Item extends ConsumerWidget {
   const Ipv6Item({super.key});
 
@@ -350,7 +375,11 @@ class NetworkListView extends StatelessWidget {
       if (system.isDesktop)
         ...generateSection(
           title: appLocalizations.system,
-          items: [const SystemProxyItem(), const BypassDomainItem()],
+          items: [
+            const SystemProxyItem(),
+            const KeepSystemProxyItem(),
+            const BypassDomainItem(),
+          ],
         ),
       ...generateSection(
         title: appLocalizations.options,

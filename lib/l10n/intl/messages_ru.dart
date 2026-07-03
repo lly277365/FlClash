@@ -499,6 +499,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "keepAliveIntervalDesc": MessageLookupByLibrary.simpleMessage(
       "Интервал поддержания TCP-соединения",
     ),
+    "keepSystemProxy": MessageLookupByLibrary.simpleMessage(
+      "Не менять системный прокси",
+    ),
+    "keepSystemProxyDesc": MessageLookupByLibrary.simpleMessage(
+      "Не изменять системный прокси при запуске и выходе",
+    ),
     "key": MessageLookupByLibrary.simpleMessage("Ключ"),
     "language": MessageLookupByLibrary.simpleMessage("Язык"),
     "layout": MessageLookupByLibrary.simpleMessage("Макет"),

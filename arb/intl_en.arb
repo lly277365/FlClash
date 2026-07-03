@@ -97,6 +97,8 @@
   "show": "Show",
   "exit": "Exit",
   "systemProxy": "System proxy",
+  "keepSystemProxy": "Keep system proxy",
+  "keepSystemProxyDesc": "Don't change the system proxy on launch or exit",
   "project": "Project",
   "core": "Core",
   "tabAnimation": "Tab animation",

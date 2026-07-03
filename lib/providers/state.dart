@@ -103,9 +103,10 @@ UpdateParams updateParams(Ref ref) {
 ProxyState proxyState(Ref ref) {
   final suspend = ref.watch(suspendProvider);
   final isStart = ref.watch(runTimeProvider.select((state) => state != null));
-  final vm2 = ref.watch(
+  final vm3 = ref.watch(
     networkSettingProvider.select(
-      (state) => VM2(state.systemProxy, state.bypassDomain),
+      (state) =>
+          VM3(state.systemProxy, state.bypassDomain, state.keepSystemProxy),
     ),
   );
   final mixedPort = ref.watch(
@@ -113,8 +114,9 @@ ProxyState proxyState(Ref ref) {
   );
   return ProxyState(
     isStart: suspend ? false : isStart,
-    systemProxy: vm2.a,
-    bassDomain: vm2.b,
+    systemProxy: vm3.a,
+    bassDomain: vm3.b,
+    keepSystemProxy: vm3.c,
     port: mixedPort,
   );
 }

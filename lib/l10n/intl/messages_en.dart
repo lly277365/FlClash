@@ -480,6 +480,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "keepAliveIntervalDesc": MessageLookupByLibrary.simpleMessage(
       "Tcp keep alive interval",
     ),
+    "keepSystemProxy": MessageLookupByLibrary.simpleMessage(
+      "Keep system proxy",
+    ),
+    "keepSystemProxyDesc": MessageLookupByLibrary.simpleMessage(
+      "Don\'t change the system proxy on launch or exit",
+    ),
     "key": MessageLookupByLibrary.simpleMessage("Key"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
     "layout": MessageLookupByLibrary.simpleMessage("Layout"),

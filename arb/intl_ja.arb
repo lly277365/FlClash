@@ -97,6 +97,8 @@
   "show": "表示",
   "exit": "終了",
   "systemProxy": "システムプロキシ",
+  "keepSystemProxy": "システムプロキシを変更しない",
+  "keepSystemProxyDesc": "起動時と終了時にシステムプロキシを変更しません",
   "project": "プロジェクト",
   "core": "コア",
   "tabAnimation": "タブアニメーション",

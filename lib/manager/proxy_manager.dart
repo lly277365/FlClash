@@ -19,6 +19,9 @@ class _ProxyManagerState extends ConsumerState<ProxyManager> {
   Future<void> _pendingUpdate = Future.value();
 
   Future<void> _updateProxy(ProxyState proxyState) async {
+    if (proxyState.keepSystemProxy) {
+      return;
+    }
     final isStart = proxyState.isStart;
     final systemProxy = proxyState.systemProxy;
     final port = proxyState.port;

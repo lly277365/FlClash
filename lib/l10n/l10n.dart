@@ -754,6 +754,26 @@ class AppLocalizations {
     );
   }
 
+  /// `Keep system proxy`
+  String get keepSystemProxy {
+    return Intl.message(
+      'Keep system proxy',
+      name: 'keepSystemProxy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Don't change the system proxy on launch or exit`
+  String get keepSystemProxyDesc {
+    return Intl.message(
+      'Don\'t change the system proxy on launch or exit',
+      name: 'keepSystemProxyDesc',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Project`
   String get project {
     return Intl.message('Project', name: 'project', desc: '', args: []);

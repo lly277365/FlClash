@@ -582,7 +582,9 @@ class SystemAction extends _$SystemAction {
       await Future.wait([
         if (needSave) preferences.saveConfig(ref.read(configProvider)),
         if (macOS != null) macOS!.updateDns(true),
-        if (proxy != null) proxy!.stopProxy(),
+        if (proxy != null &&
+            !ref.read(networkSettingProvider).keepSystemProxy)
+          proxy!.stopProxy(),
         if (tray != null) tray!.destroy(),
       ]);
       await window?.close();
